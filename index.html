@@ -25,17 +25,31 @@
         body {background: linear-gradient(to bottom, rgb(208, 73, 197), rgb(94, 6, 237));
         margin: 0;}
         img { width:20rem;
-             height: 20rem;}
+             height: 20rem;
+             animation: spin3D 4.2s linear infinite;
+             img:hover{animation:shake 0.5s; animation-iteration-count: infinite;}}
+        @keyframes shake{ 0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }} 
+             @keyframes spin3D {
+            from { transform: rotateY(0deg) rotateX(0deg) rotateZ(0deg); }
+            to { transform: rotateY(360deg) rotateX(360deg) rotateZ(360deg); }          
+             }
     </style>
 </head>
 <body>
     <main>
         <h1>You spin me round round baby round round</h1>
         <img src="./img/62f3816208da00b7f0e1424117f1ab9e.jpg" alt="perrito tqm">
-        <iframe> 
-            src="https://youtu.be/PGNiXGX2nLU?t=42autoplay=1&mute=1" 
-        allow="autoplay; encrypted-media"
-        </iframe>
-    </main>
+        <audio src="sound/Dead or Alive - You spin me Right Round Chorus Loop - BrandonHedgehog.mp3" loop autoplay> </audio>
+        </main>
 </body>
 </html>
